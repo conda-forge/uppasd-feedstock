@@ -1,2 +1,2 @@
-mkl:
-  - '2025'  # [win]
+fortran_compiler_version:   # [win]
+  - 22                      # [win]
